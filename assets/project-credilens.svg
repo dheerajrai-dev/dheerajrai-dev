@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" width="100%" role="img" aria-label="CrediLens — Explainable credit default risk engine">
+  <rect x="0.5" y="0.5" width="839" height="111" rx="10" fill="#0a0a0a" stroke="#242424" />
+  <rect x="16" y="18" width="3" height="76" rx="1.5" fill="#d4ff3a" />
+  <text x="32" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <tspan fill="#f5f5f0" font-size="16" font-weight="600">CrediLens</tspan>
+    <tspan fill="#8a8a85" font-size="14">  —  Explainable credit default risk engine</tspan>
+  </text>
+  <text x="816" y="35" text-anchor="end" fill="#d4ff3a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">PYTHON / ML ↗</text>
+  <text x="32" y="63" fill="#c4c4be" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Compares four credit-risk ML models with per-prediction TreeSHAP attributions and FastAPI UI.</text>
+  <text x="32" y="90" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">XGBoost <tspan fill="#d4ff3a">·</tspan> scikit-learn <tspan fill="#d4ff3a">·</tspan> TreeSHAP <tspan fill="#d4ff3a">·</tspan> FastAPI <tspan fill="#d4ff3a">·</tspan> Streamlit</text>
+</svg>
