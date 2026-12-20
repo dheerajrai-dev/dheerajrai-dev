@@ -12,8 +12,8 @@
 
 <img src="./assets/header-projects.svg" width="100%" alt="02 / Selected Projects" />
 
-<a href="https://github.com/dheerajrai-dev/Sylloge">
-  <img src="./assets/project-sylloge.svg" width="100%" alt="Sylloge — Air-gapped supervisory cybersecurity analytics" />
+<a href="https://github.com/dheerajrai-dev/SyncRoom">
+  <img src="./assets/project-syncroom.svg" width="100%" alt="SyncRoom — Ephemeral real-time collaborative workspaces" />
 </a>
 
 <a href="https://github.com/dheerajrai-dev/NextRole">
