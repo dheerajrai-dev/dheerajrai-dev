@@ -1,8 +1,8 @@
 <a href="https://github.com/dheerajrai-dev">
-  <img src="./assets/hero.svg" width="100%" alt="Dheeraj Rai - AI and Systems" />
+  <img src="./assets/hero.svg" width="100%" alt="Dheeraj Rai - AI Engineering · Software Architecture" />
 </a>
 
-<img src="./assets/about.svg" width="100%" alt="About Dheeraj Rai: Agentic AI workflows, explainable ML pipelines, and deterministic backend systems" />
+<img src="./assets/about.svg" width="100%" alt="About Dheeraj Rai: Python developer focused on backend development and AI systems" />
 
 <img src="./assets/header-projects.svg" width="100%" alt="Selected Projects" />
 
