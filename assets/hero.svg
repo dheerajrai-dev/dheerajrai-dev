@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="100%" role="img" aria-label="Dheeraj Rai - AI and Systems">
+  <defs>
+    <clipPath id="hero-frame">
+      <rect x="0.5" y="0.5" width="839" height="339" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-frame)">
+    <!-- Matte dark ground -->
+    <rect x="0" y="0" width="840" height="340" fill="#0a0a0a" />
+
+    <!-- Top metadata bar -->
+    <text x="32" y="32" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">@DHEERAJRAI-DEV</text>
+    <text x="420" y="32" text-anchor="middle" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">(PORTFOLIO)</text>
+    <text x="808" y="32" text-anchor="end" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">ON GITHUB SINCE 2026</text>
+    <line x1="32" y1="48" x2="808" y2="48" stroke="#1e1e1e" stroke-width="1" />
+
+    <!-- Left editorial typography -->
+    <rect x="32" y="79" width="8" height="8" fill="#d4ff3a" />
+    <text x="48" y="87" fill="#f5f5f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.2">HI, I'M</text>
+
+    <text x="32" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-1.5" fill="#f5f5f0">DHEERAJ RAI<tspan fill="#d4ff3a" font-size="22" dx="8" dy="-2">■</tspan></text>
+
+    <text x="32" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="1.5" fill="none" stroke="#f5f5f0" stroke-width="1.35">AI &amp; SYSTEMS</text>
+
+    <text x="32" y="256" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">
+      AGENTIC AI <tspan fill="#d4ff3a">·</tspan> ML / DL <tspan fill="#d4ff3a">·</tspan> BACKEND INFRA
+    </text>
+
+    <!-- Right AI Systems architectural topology graphic -->
+    <g>
+      <!-- Subtle frame corners -->
+      <path d="M520 78 v-10 h10 M798 68 h10 v10 M520 256 v10 h10 M798 266 h10 v-10" fill="none" stroke="#2e2e2b" stroke-width="1.2" />
+
+      <!-- Concentric inference rings -->
+      <circle cx="664" cy="167" r="78" fill="none" stroke="#1b1b19" stroke-width="1" stroke-dasharray="4 4" />
+      <circle cx="664" cy="167" r="52" fill="none" stroke="#242421" stroke-width="1" />
+      <circle cx="664" cy="167" r="25" fill="none" stroke="#d4ff3a" stroke-opacity="0.35" stroke-width="1.2" />
+
+      <!-- Graph edges -->
+      <line x1="564" y1="115" x2="664" y2="167" stroke="#2a2a27" stroke-width="1.2" />
+      <line x1="564" y1="167" x2="664" y2="167" stroke="#d4ff3a" stroke-opacity="0.7" stroke-width="1.5" />
+      <line x1="564" y1="219" x2="664" y2="167" stroke="#2a2a27" stroke-width="1.2" />
+
+      <line x1="664" y1="167" x2="764" y2="128" stroke="#d4ff3a" stroke-opacity="0.7" stroke-width="1.5" />
+      <line x1="664" y1="167" x2="764" y2="206" stroke="#2a2a27" stroke-width="1.2" />
+      <line x1="764" y1="128" x2="764" y2="206" stroke="#222220" stroke-width="1" stroke-dasharray="3 3" />
+
+      <!-- Input nodes -->
+      <circle cx="564" cy="115" r="7" fill="#141414" stroke="#3d3d39" stroke-width="1.4" />
+      <circle cx="564" cy="167" r="8" fill="#141414" stroke="#d4ff3a" stroke-width="1.6" />
+      <circle cx="564" cy="167" r="2.5" fill="#d4ff3a" />
+      <circle cx="564" cy="219" r="7" fill="#141414" stroke="#3d3d39" stroke-width="1.4" />
+
+      <!-- Core reasoning hub -->
+      <circle cx="664" cy="167" r="13" fill="#0a0a0a" stroke="#d4ff3a" stroke-width="1.8" />
+      <rect x="660" y="163" width="8" height="8" fill="#d4ff3a" />
+
+      <!-- Output nodes -->
+      <circle cx="764" cy="128" r="8" fill="#141414" stroke="#d4ff3a" stroke-width="1.6" />
+      <circle cx="764" cy="128" r="2.5" fill="#d4ff3a" />
+      <circle cx="764" cy="206" r="7" fill="#141414" stroke="#3d3d39" stroke-width="1.4" />
+
+      <!-- Telemetry label -->
+      <circle cx="708" cy="253" r="2.5" fill="#d4ff3a" />
+      <text x="716" y="256.5" fill="#8a8a85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2">SYSTEMS.ONLINE</text>
+    </g>
+
+    <!-- Bottom electric lime ticker bar -->
+    <rect x="0" y="292" width="840" height="48" fill="#d4ff3a" />
+    <text x="420" y="321" text-anchor="middle" fill="#0a0a0a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800" letter-spacing="1.8">
+      PYTHON  ✦  PYTORCH  ✦  FASTAPI  ✦  XGBOOST  ✦  POSTGRESQL  ✦  DOCKER
+    </text>
+  </g>
+
+  <!-- Crisp outer border drawn over clip -->
+  <rect x="0.5" y="0.5" width="839" height="339" rx="12" fill="none" stroke="#242424" />
+</svg>
