@@ -4,13 +4,7 @@
 
 <img src="./assets/about.svg" width="100%" alt="About Dheeraj Rai: Agentic AI workflows, explainable ML pipelines, and deterministic backend systems" />
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/dheeraj-rai-/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://github.com/dheerajrai-dev"><img src="./assets/link-github.svg" height="36" alt="GitHub" /></a>&nbsp;
-  <a href="mailto:dheerajrai.devx@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email dheerajrai.devx@gmail.com" /></a>
-</p>
-
-<img src="./assets/header-projects.svg" width="100%" alt="02 / Selected Projects" />
+<img src="./assets/header-projects.svg" width="100%" alt="Selected Projects" />
 
 <p>
   <a href="https://github.com/dheerajrai-dev/SyncRoom"><img src="./assets/project-syncroom.svg" width="100%" alt="SyncRoom: Ephemeral real-time collaborative workspace" /></a>
@@ -32,4 +26,12 @@
   <a href="https://github.com/dheerajrai-dev?tab=repositories"><img src="./assets/link-all-repos.svg" height="34" alt="All repositories on GitHub" /></a>
 </p>
 
-<img src="./assets/stack.svg" width="100%" alt="03 / Technical Stack" />
+<img src="./assets/stack.svg" width="100%" alt="Technical Stack" />
+
+<img src="./assets/footer.svg" width="100%" alt="Let's connect" />
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/dheeraj-rai-/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://github.com/dheerajrai-dev"><img src="./assets/link-github.svg" height="36" alt="GitHub" /></a>&nbsp;
+  <a href="mailto:dheerajrai.devx@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email dheerajrai.devx@gmail.com" /></a>
+</p>
